@@ -1,3 +1,5 @@
-[Wiki home](https://github.com/RaddedMC/SmartFrame/wiki)
-[Setup and initial configuration](https://github.com/RaddedMC/SmartFrame/wiki/Setup-and-initial-configuration)
-[Advanced configuration](https://github.com/RaddedMC/SmartFrame/wiki/Advanced-configuration)
+# [Wiki home](https://github.com/RaddedMC/SmartFrame/wiki)
+
+### [Setup and initial configuration](https://github.com/RaddedMC/SmartFrame/wiki/Setup-and-initial-configuration)
+
+### [Advanced configuration](https://github.com/RaddedMC/SmartFrame/wiki/Advanced-configuration)
