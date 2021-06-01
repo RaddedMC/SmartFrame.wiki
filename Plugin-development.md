@@ -1,0 +1,2 @@
+More instructions will come soon, but for now, try some of the templates in `Plugin Templates/`.
+When you are ready to add your plugin to SmartFrame, create a pull request or message me on [Discord](https://discord.gg/9Ms4bFw)!
