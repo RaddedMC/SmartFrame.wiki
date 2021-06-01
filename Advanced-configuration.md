@@ -1,4 +1,4 @@
-# Optional configuration:
+# Advanced configuration:
 
 ## Commands
 
