@@ -1,0 +1,2 @@
+Check out the `Available Plugins/` folder to browse currently available plugins. To activate a plugin, simply copy-paste the files within their subfolders into your `Plugins/` folder.
+### Make sure to follow any additional instructions for the plugins you've chosen!
