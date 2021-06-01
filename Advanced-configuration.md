@@ -1,5 +1,3 @@
-# Advanced configuration:
-
 ## Commands
 
 ### You can add commands that run before or after the SmartFrame image generation:
