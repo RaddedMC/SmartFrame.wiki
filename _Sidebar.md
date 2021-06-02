@@ -8,4 +8,3 @@
 #### [Plugin development](https://github.com/RaddedMC/SmartFrame/wiki/Plugin-development)
 ## Examples and troubleshooting
 #### [Examples](https://github.com/RaddedMC/SmartFrame/wiki/Example-configurations)
-#### [Troubleshooting]
