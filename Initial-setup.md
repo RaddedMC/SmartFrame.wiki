@@ -2,7 +2,7 @@
 
 `git clone https://www.github.com/RaddedMC/SmartFrame`
 
-`pip install pillow termcolor pandas console-menu`
+`pip install pillow termcolor console-menu`
 
 ------------
 
