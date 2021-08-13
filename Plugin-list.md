@@ -14,6 +14,7 @@ This plugin will determine your wifi signal strength and display it in a 1x1 car
 As this is a 1x1 plugin, it could show up in the top right corner of your time bar. If your time text is cut off, make sure to adjust the scale value in `config.cfg`.
 
 ## ChromecastList.py by [Raminh05](https://github.com/raminh05), [RaddedMC](https://github.com/RaddedMC) [4x0-4]
+![Screenshot of ChromecastList plugin -- Descriptive info of what 2 devices are doing](https://i.imgur.com/W0u02zF.png)
 ### Notice:
 This plugin is still quite experimental. There are some issues with the `pychromecast` library that we haven't yet optimized for. If SmartFrame crashes or takes longer than usual to generate an image, this plugin is most likely the culprit.
 ### Description:
@@ -26,6 +27,7 @@ This plugin scans your network for Google Cast capable devices (Chromecast, Goog
 This plugin was made using the ObjectGroups template.
 
 ## COVIDTrends.py by [Raminh05](https://github.com/raminh05) [4x1]
+![Screenshot of COVIDTrends plugin -- There are 3 less new cases in Ontario!](https://i.imgur.com/lLQ30Ui.png)
 ### Description:
 Using similar backends to `NewCovidCasesMLHU` and `NewCovidCasesOntario`, this plugin will tell you the increase or decrease in new COVID-19 cases in Ontario, Canada and London, Ontario, Canada. This plugin is capable of only generating a Card every 10 minutes, if enabled.
 ### Dependencies:
@@ -35,6 +37,7 @@ Using similar backends to `NewCovidCasesMLHU` and `NewCovidCasesOntario`, this p
 * Specify `True` or `False` (case matters!) on line 12 to enable or disable the time intervals feature of this plugin.
 
 ## Forecast.py by [Raminh05](https://github.com/raminh05) [4x5]
+![Screenshot of Forecast plugin -- Detailed report of Toronto, Ontario's weather forecast](https://i.imgur.com/1zMk5vO.png)
 ### Notice:
 This plugin does have known bugs.
 ### Description:
@@ -54,6 +57,7 @@ This is a large plugin and may not fit on shorter/smaller displays.
 This plugin was made using the ObjectGroups template.
 
 ## NewCovidCasesMLHU.py by [Raminh05](https://github.com/raminh05) [2x2]
+![Screenshot of NewCovidCasesMLHU plugin -- There are 15 new cases in London, Ontario!](https://i.imgur.com/tgi5sKX.png)
 ### Description:
 Using similar backends to `COVIDTrends` and `NewCovidCasesOntario`, this plugin will tell you how many new COVID-19 cases are in the London, Ontario area.
 ### Dependencies:
@@ -65,6 +69,7 @@ Using similar backends to `COVIDTrends` and `NewCovidCasesOntario`, this plugin 
 This plugin was made using the SingleNumber template.
 
 ## NewCovidCasesOntario.py by [Raminh05](https://github.com/raminh05) [2x2]
+![Screenshot of NewCovidCasesOntario plugin -- There are 510 new cases in Ontario!](https://i.imgur.com/piNQNk7.png)
 ### Description:
 Using similar backends to `COVIDTrends` and `NewCovidCasesMLHU`, this plugin will tell you how many new COVID-19 cases are in the London, Ontario area.
 ### Dependencies:
@@ -88,6 +93,7 @@ Uses [nmap](https://nmap.org/) to scan for devices on your network and displays 
 This plugin was made using the ObjectGroups template.
 
 ## Philips Hue.py by [RaddedMC](https://github.com/raddedmc) [4x0-4]
+![Screenshot of Philips Hue plugin -- A detailed description of RaddedMC's Smart Lighting system](https://i.imgur.com/VriuRNY.png)
 ### Notice:
 This plugin has not yet been tested on RGB lights as no one on the SmartFrame team owns RGB Philips Hue lights. Let us know how this plugin works for you on our [Discord](https://discord.gg/9Ms4bFw)!
 ### Description:
