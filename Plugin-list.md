@@ -81,6 +81,7 @@ Uses [nmap](https://nmap.org/) to scan for devices on your network and displays 
 `pip install python-nmap`
 ### Setup:
 * Copy this plugin into your Plugins/ directory
+* Make sure that nmap is installed in your machine (https://nmap.org)
 * That's it!
 ### Developer info:
 This plugin was made using the ObjectGroups template.
