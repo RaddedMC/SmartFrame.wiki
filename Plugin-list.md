@@ -1,6 +1,6 @@
 # List of plugins in `Available Plugins/`
 ## 1WifiStatus.py by [RaddedMC](https://github.com/RaddedMC) [1x1]
-![Screenshot of 1WifiStatus plugin -- 3/4 bars of Wi-Fi signal](https://imgur.com/dSlEzEe)
+![Screenshot of 1WifiStatus plugin -- 3/4 bars of Wi-Fi signal](https://i.imgur.com/dSlEzEe.png)
 ### Description:
 This plugin will determine your wifi signal strength and display it in a 1x1 card with an icon. Pretty simple!
 ### Dependencies:
