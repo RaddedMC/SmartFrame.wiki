@@ -4,6 +4,12 @@
 
 `pip install pillow termcolor console-menu`
 
+***OR***
+
+Install the required dependencies using pip and requirements.txt
+
+`pip install -r requirements.txt`
+
 ------------
 
 ## Next, create your config file:
